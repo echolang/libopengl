@@ -11,13 +11,13 @@ This is also not a window. You still need GLFW, SDL, or whatever you use to crea
 ## The simple case
 
 ```bash
-epm add echolang/libopengl --git https://github.com/echolang/libopengl --range ^0.1
+epm add echolang/libopengl
 ```
 
 That is all for the GL table. For a window and a context, add libglfw too:
 
 ```bash
-epm add echolang/libglfw --git https://github.com/echolang/libglfw --range ^0.1
+epm add echolang/libglfw
 ```
 
 The `gl` namespace is there as soon as the module loads. After `glfw::makeContextCurrent`, you load the table, then you call it:
